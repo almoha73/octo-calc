@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <linearGradient id="gMul" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B03BFF"/>
+      <stop offset="100%" stop-color="#6A2BD8"/>
+    </linearGradient>
+    <linearGradient id="gEq" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF48D8"/>
+      <stop offset="100%" stop-color="#D63BF0"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" fill="#100030"/>
+  <g transform="translate(54,54) scale(1.22) translate(-54,-54)">
+    <rect x="28.5" y="29" width="24.5" height="24" rx="12" fill="#2E1668"/>
+    <rect x="55" y="29" width="24.5" height="24" rx="12" fill="url(#gMul)"/>
+    <rect x="28.5" y="55" width="24.5" height="24" rx="12" fill="#2E1668"/>
+    <rect x="55" y="55" width="24.5" height="24" rx="12" fill="url(#gEq)"/>
+    <path fill="none" stroke="#FFC8F2" stroke-width="3" stroke-linecap="round" d="M35.25,41.0H46.25"/>
+    <path fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" d="M62.96,36.71L71.54,45.29M71.54,36.71L62.96,45.29"/>
+    <path fill="none" stroke="#FFC8F2" stroke-width="3" stroke-linecap="round" d="M35.25,67.0H46.25M40.75,61.5V72.5"/>
+    <path fill="none" stroke="#100030" stroke-width="3" stroke-linecap="round" d="M61.75,64.4H72.75M61.75,69.6H72.75"/>
+  </g>
+</svg>
